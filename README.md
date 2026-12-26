@@ -1,10 +1,20 @@
 # SpaceLingo（空间译）
 
+**中文** | [English](README.en.md)
+
 **作者 / Maintainer：yRlwAaa**
 
 安卓端 X Spaces **全本地离线**实时翻译悬浮字幕 App。抓取手机系统内部播放的声音，在本机完成语音识别与翻译，并在 X 上方显示悬浮字幕。不修改 X、不采集屏幕画面、不保存音频、不需要 API Key。
 
 当前源码版本：`1.5.0-local`（Android 10+，arm64-v8a）。
+
+**下载 APK**：[v1.5.0-local Release](https://github.com/yRlwAaa/SpaceLingo/releases/tag/v1.5.0-local)（debug 签名测试版）
+
+## 界面
+
+<p align="center">
+  <img src="docs/screenshots/home.png" width="320" alt="空间译主界面：准备开听、翻译至、开始同传与字幕记录">
+</p>
 
 ## 功能
 
@@ -47,6 +57,7 @@ app/
   src/main/res/                 # 图标、字体、资源
   src/main/assets/licenses/     # 第三方许可证
   src/test/                     # JVM 单测
+LICENSES/                       # 第三方许可证的顶层副本
 ```
 
 ## 构建
@@ -103,7 +114,11 @@ chmod +x gradlew
 - **萝莉体 第二版**：随包提供 `app/src/main/res/font/loli.ttf`；字体来源为字体家（zitijia.com）免费下载页，其原始说明标注个人学习/交流使用，商业或嵌入使用的授权需自行向原作者/厂商确认。原始说明保存在 `app/src/main/assets/licenses/LoliFont-license.txt`。
 - 详细第三方说明见 [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md)
 
-App 源码目前**没有附带开源许可证**；在公开分发前请选择并添加合适的 `LICENSE`。
+## 许可
+
+App 源码与界面采用 **MIT License**，见 [`LICENSE`](LICENSE)。
+
+第三方运行时、模型和字体遵循各自许可，副本在 [`LICENSES/`](LICENSES)，原始文件也随 App 在 `app/src/main/assets/licenses/`。MIT 许可证不覆盖这些第三方组件，也不替代萝莉体的授权要求。
 
 ## 已知限制
 
