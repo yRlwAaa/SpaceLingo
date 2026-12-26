@@ -1,0 +1,28 @@
+# Gradle / Kotlin
+.gradle/
+.kotlin/
+build/
+**/build/
+
+# Android Studio
+.idea/
+*.iml
+local.properties
+
+# Build outputs
+dist/
+*.apk
+*.aab
+
+# Signing material
+*.keystore
+*.jks
+
+# Local model / toolchain caches
+models/
+toolchain-runtime/
+
+# Memory / OS noise
+.dsh-memory/
+.DS_Store
+Thumbs.db
